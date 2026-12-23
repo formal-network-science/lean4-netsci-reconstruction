@@ -42,3 +42,472 @@ title = "Similarity of vertices and link prediction"
 [[family]]
 id = 3
 title = "Reconstruction from queries"
+
+# ---------------------------------------------------------------------------------------------
+# 1. Reconstruction from data
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "meinshausen2006"
+family = 1
+order = 1
+authors = "Meinshausen, Bühlmann"
+year = "2006"
+title = "High-dimensional graphs and variable selection with the Lasso"
+url = "https://doi.org/10.1214/009053606000000281"
+kind = "theory"
+root = "Meinshausen2006"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "yuan2007"
+family = 1
+order = 2
+authors = "Yuan, Lin"
+year = "2007"
+title = "Model selection and estimation in the Gaussian graphical model"
+url = "https://doi.org/10.1093/biomet/asm018"
+kind = "theory+method"
+root = "Yuan2007"
+status = "todo"
+
+[[paper]]
+id = "friedman2008-lasso"
+family = 1
+order = 3
+authors = "Friedman, Hastie, Tibshirani"
+year = "2008"
+title = "Sparse inverse covariance estimation with the graphical lasso"
+url = "https://doi.org/10.1093/biostatistics/kxm045"
+kind = "method"
+root = "Friedman2008Lasso"
+status = "todo"
+
+[[paper]]
+id = "guimera2009"
+family = 1
+order = 4
+authors = "Guimerà, Sales-Pardo"
+year = "2009"
+title = "Missing and spurious interactions and the reconstruction of complex networks"
+url = "https://doi.org/10.1073/pnas.0908366106"
+kind = "method"
+root = "Guimera2009"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "montanari2009"
+family = 1
+order = 5
+authors = "Montanari, Bento"
+year = "2009"
+title = "Which graphical models are difficult to learn?"
+url = "https://papers.nips.cc/paper_files/paper/2009/hash/22fb0cee7e1f3bde58293de743871417-Abstract.html"
+kind = "theory"
+root = "Montanari2009"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 22 (NeurIPS 2009)."
+
+[[paper]]
+id = "ravikumar2010"
+family = 1
+order = 6
+authors = "Ravikumar, Wainwright, Lafferty"
+year = "2010"
+title = "High-dimensional Ising model selection using ℓ1-regularized logistic regression"
+url = "https://doi.org/10.1214/09-aos691"
+kind = "theory"
+root = "Ravikumar2010"
+status = "todo"
+
+[[paper]]
+id = "ravikumar2011"
+family = 1
+order = 7
+authors = "Ravikumar, Wainwright, Raskutti, Yu"
+year = "2011"
+title = "High-dimensional covariance estimation by minimizing ℓ1-penalized log-determinant divergence"
+url = "https://doi.org/10.1214/11-ejs631"
+kind = "theory"
+root = "Ravikumar2011"
+status = "todo"
+
+[[paper]]
+id = "anandkumar2012"
+family = 1
+order = 8
+authors = "Anandkumar, Tan, Huang, Willsky"
+year = "2012"
+title = "High-dimensional structure estimation in Ising models: Local separation criterion"
+url = "https://doi.org/10.1214/12-aos1009"
+kind = "theory"
+root = "Anandkumar2012"
+status = "todo"
+
+[[paper]]
+id = "santhanam2012"
+family = 1
+order = 9
+authors = "Santhanam, Wainwright"
+year = "2012"
+title = "Information-Theoretic Limits of Selecting Binary Graphical Models in High Dimensions"
+url = "https://doi.org/10.1109/tit.2012.2191659"
+kind = "theory"
+root = "Santhanam2012"
+status = "todo"
+
+[[paper]]
+id = "bresler2013"
+family = 1
+order = 10
+authors = "Bresler, Mossel, Sly"
+year = "2013"
+title = "Reconstruction of Markov Random Fields from Samples: Some Observations and Algorithms"
+url = "https://doi.org/10.1137/100796029"
+kind = "theory"
+root = "Bresler2013"
+status = "todo"
+
+[[paper]]
+id = "bresler2015"
+family = 1
+order = 11
+authors = "Bresler"
+year = "2015"
+title = "Efficiently Learning Ising Models on Arbitrary Graphs"
+url = "https://doi.org/10.1145/2746539.2746631"
+kind = "theory+algorithm"
+root = "Bresler2015"
+status = "todo"
+note = "In the 47th Annual ACM Symposium on Theory of Computing (STOC 2015), pp. 771-782."
+
+[[paper]]
+id = "priebe2015"
+family = 1
+order = 12
+authors = "Priebe, Sussman, Tang, Vogelstein"
+year = "2015"
+title = "Statistical Inference on Errorfully Observed Graphs"
+url = "https://doi.org/10.1080/10618600.2014.951049"
+kind = "method"
+root = "Priebe2015"
+status = "todo"
+
+[[paper]]
+id = "dong2016"
+family = 1
+order = 13
+authors = "Dong, Thanou, Frossard, Vandergheynst"
+year = "2016"
+title = "Learning Laplacian Matrix in Smooth Graph Signal Representations"
+url = "https://doi.org/10.1109/tsp.2016.2602809"
+kind = "theory+algorithm"
+root = "Dong2016"
+status = "todo"
+
+[[paper]]
+id = "kalofolias2016"
+family = 1
+order = 14
+authors = "Kalofolias"
+year = "2016"
+title = "How to learn a graph from smooth signals"
+url = "https://proceedings.mlr.press/v51/kalofolias16.html"
+kind = "theory+algorithm"
+root = "Kalofolias2016"
+status = "todo"
+note = "In the 19th International Conference on Artificial Intelligence and Statistics (AISTATS 2016), PMLR 51, pp. 920-929."
+
+[[paper]]
+id = "balachandran2017"
+family = 1
+order = 15
+authors = "Balachandran, Kolaczyk, Viles"
+year = "2017"
+title = "On the Propagation of Low-Rate Measurement Error to Subgraph Counts in Large Networks"
+url = "https://www.jmlr.org/papers/v18/16-497.html"
+kind = "theory"
+root = "Balachandran2017"
+status = "todo"
+note = "Journal of Machine Learning Research 18 (2017), 1-33."
+
+[[paper]]
+id = "egilmez2017"
+family = 1
+order = 16
+authors = "Egilmez, Pavez, Ortega"
+year = "2017"
+title = "Graph Learning From Data Under Laplacian and Structural Constraints"
+url = "https://doi.org/10.1109/jstsp.2017.2726975"
+kind = "theory+algorithm"
+root = "Egilmez2017"
+status = "todo"
+
+[[paper]]
+id = "klivans2017"
+family = 1
+order = 17
+authors = "Klivans, Meka"
+year = "2017"
+title = "Learning Graphical Models Using Multiplicative Weights"
+url = "https://doi.org/10.1109/focs.2017.39"
+kind = "theory"
+root = "Klivans2017"
+status = "todo"
+note = "In the 2017 IEEE 58th Annual Symposium on Foundations of Computer Science (FOCS 2017), pp. 343-354."
+
+[[paper]]
+id = "segarra2017"
+family = 1
+order = 18
+authors = "Segarra, Marques, Mateos, Ribeiro"
+year = "2017"
+title = "Network Topology Inference from Spectral Templates"
+url = "https://doi.org/10.1109/tsipn.2017.2731051"
+kind = "theory+algorithm"
+root = "Segarra2017"
+status = "todo"
+
+[[paper]]
+id = "le2018"
+family = 1
+order = 19
+authors = "Le, Levin, Levina"
+year = "2018"
+title = "Estimating a network from multiple noisy realizations"
+url = "https://doi.org/10.1214/18-ejs1521"
+kind = "theory"
+root = "Le2018"
+status = "todo"
+
+[[paper]]
+id = "newman2018"
+family = 1
+order = 20
+authors = "Newman"
+year = "2018"
+title = "Network structure from rich but noisy data"
+url = "https://doi.org/10.1038/s41567-018-0076-1"
+kind = "method"
+root = "Newman2018"
+status = "todo"
+
+[[paper]]
+id = "newman2018-unreliable"
+family = 1
+order = 21
+authors = "Newman"
+year = "2018"
+title = "Estimating network structure from unreliable measurements"
+url = "https://doi.org/10.1103/PhysRevE.98.062321"
+kind = "theory"
+root = "Newman2018Unreliable"
+status = "todo"
+
+[[paper]]
+id = "peixoto2019-network"
+family = 1
+order = 22
+authors = "Peixoto"
+year = "2019"
+title = "Network Reconstruction and Community Detection from Dynamics"
+url = "https://doi.org/10.1103/PhysRevLett.123.128301"
+kind = "method"
+root = "Peixoto2019Network"
+status = "todo"
+
+[[paper]]
+id = "kumar2020"
+family = 1
+order = 23
+authors = "Kumar, Ying, Cardoso, Palomar"
+year = "2020"
+title = "A Unified Framework for Structured Graph Learning via Spectral Constraints"
+url = "https://www.jmlr.org/papers/v21/19-276.html"
+kind = "theory+algorithm"
+root = "Kumar2020"
+status = "todo"
+note = "Journal of Machine Learning Research 21 (2020), 1-60."
+
+[[paper]]
+id = "young2021"
+family = 1
+order = 24
+authors = "Young, Petri, Peixoto"
+year = "2021"
+title = "Hypergraph reconstruction from network data"
+url = "https://doi.org/10.1038/s42005-021-00637-w"
+kind = "method"
+root = "Young2021"
+status = "todo"
+
+[[paper]]
+id = "chang2022"
+family = 1
+order = 25
+authors = "Chang, Kolaczyk, Yao"
+year = "2022"
+title = "Estimation of Subgraph Densities in Noisy Networks"
+url = "https://doi.org/10.1080/01621459.2020.1778482"
+kind = "theory"
+root = "Chang2022"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 2. Similarity of vertices and link prediction
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "adamic2003"
+family = 2
+order = 1
+authors = "Adamic, Adar"
+year = "2003"
+title = "Friends and neighbors on the Web"
+url = "https://doi.org/10.1016/s0378-8733(03)00009-1"
+kind = "method"
+root = "Adamic2003"
+status = "todo"
+
+[[paper]]
+id = "leicht2006"
+family = 2
+order = 2
+authors = "Leicht, Holme, Newman"
+year = "2006"
+title = "Vertex similarity in networks"
+url = "https://doi.org/10.1103/PhysRevE.73.026120"
+kind = "theory+method"
+root = "Leicht2006"
+status = "todo"
+
+[[paper]]
+id = "liben-nowell2007"
+family = 2
+order = 3
+authors = "Liben-Nowell, Kleinberg"
+year = "2007"
+title = "The link-prediction problem for social networks"
+url = "https://doi.org/10.1002/asi.20591"
+kind = "empirical"
+root = "LibenNowell2007"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "zhou2009"
+family = 2
+order = 4
+authors = "Zhou, Lü, Zhang"
+year = "2009"
+title = "Predicting missing links via local information"
+url = "https://doi.org/10.1140/epjb/e2009-00335-8"
+kind = "method"
+root = "Zhou2009"
+status = "todo"
+
+[[paper]]
+id = "backstrom2011"
+family = 2
+order = 5
+authors = "Backstrom, Leskovec"
+year = "2011"
+title = "Supervised random walks: predicting and recommending links in social networks"
+url = "https://doi.org/10.1145/1935826.1935914"
+kind = "theory+algorithm"
+root = "Backstrom2011"
+status = "todo"
+note = "In the 4th ACM International Conference on Web Search and Data Mining (WSDM 2011), pp. 635-644."
+
+[[paper]]
+id = "sarkar2011"
+family = 2
+order = 6
+authors = "Sarkar, Chakrabarti, Moore"
+year = "2011"
+title = "Theoretical Justification of Popular Link Prediction Heuristics"
+url = "https://www.ijcai.org/proceedings/2011/0453.pdf"
+kind = "theory"
+root = "Sarkar2011"
+status = "todo"
+note = "In the 22nd International Joint Conference on Artificial Intelligence (IJCAI 2011), pp. 2722-2727."
+
+[[paper]]
+id = "cohen2015"
+family = 2
+order = 7
+authors = "Cohen, Zohar"
+year = "2015"
+title = "An Axiomatic Approach to Link Prediction"
+url = "https://doi.org/10.1609/aaai.v29i1.9189"
+kind = "theory"
+root = "Cohen2015"
+status = "todo"
+
+[[paper]]
+id = "lu2015"
+family = 2
+order = 8
+authors = "Lü, Pan, Zhou, Zhang, Stanley"
+year = "2015"
+title = "Toward link predictability of complex networks"
+url = "https://doi.org/10.1073/pnas.1424644112"
+kind = "method"
+root = "Lu2015"
+status = "todo"
+
+[[paper]]
+id = "zhao2017"
+family = 2
+order = 9
+authors = "Zhao, Wu, Levina, Zhu"
+year = "2017"
+title = "Link Prediction for Partially Observed Networks"
+url = "https://doi.org/10.1080/10618600.2017.1286243"
+kind = "theory"
+root = "Zhao2017"
+status = "todo"
+
+[[paper]]
+id = "zhang2018"
+family = 2
+order = 10
+authors = "Zhang, Chen"
+year = "2018"
+title = "Link Prediction Based on Graph Neural Networks"
+url = "https://papers.nips.cc/paper_files/paper/2018/hash/53f0d7c537d99b3824f0f99d62ea2428-Abstract.html"
+kind = "theory"
+root = "Zhang2018"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 31 (NeurIPS 2018)."
+
+[[paper]]
+id = "zhang2021"
+family = 2
+order = 11
+authors = "Zhang, Li, Xia, Wang, Jin"
+year = "2021"
+title = "Labeling Trick: A Theory of Using Graph Neural Networks for Multi-Node Representation Learning"
+url = "https://papers.nips.cc/paper_files/paper/2021/hash/4be49c79f233b4f4070794825c323733-Abstract.html"
+kind = "theory"
+root = "Zhang2021"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 34 (NeurIPS 2021), pp. 9061-9073."
+
+# ---------------------------------------------------------------------------------------------
+# 3. Reconstruction from queries
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "alon2005"
+family = 3
+order = 1
+authors = "Alon, Asodi"
+year = "2005"
+title = "Learning a Hidden Subgraph"
+url = "https://doi.org/10.1137/s0895480103431071"
+kind = "theory+algorithm"
+root = "Alon2005"
+status = "todo"
