@@ -1,5 +1,5 @@
 # The papers of this hub, one [[paper]] per repository to be, grouped by family: the reconstruction of
-# a network from data, and the similarity of vertices and the prediction of links.
+# a network from data and from queries, and the similarity of vertices and the prediction of links.
 #
 # The citations were checked against Crossref, DataCite, arXiv and the publishers' pages. Each
 # formalization records the exact citation of its paper in its Phase 0, and corrects the entry
@@ -38,3 +38,7 @@ title = "Reconstruction from data"
 [[family]]
 id = 2
 title = "Similarity of vertices and link prediction"
+
+[[family]]
+id = 3
+title = "Reconstruction from queries"

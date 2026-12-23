@@ -3,8 +3,8 @@
 [![CI](https://github.com/formal-network-science/lean4-netsci-reconstruction/actions/workflows/ci.yml/badge.svg)](https://github.com/formal-network-science/lean4-netsci-reconstruction/actions/workflows/ci.yml)
 
 Lean 4 formalizations of papers on network reconstruction and link prediction: the inference of the
-edges of a network from data, from dynamics or from an observation with errors, the similarity of
-vertices, and the prediction of links.
+edges of a network from data, from dynamics, from an observation with errors or from queries, the
+similarity of vertices, and the prediction of links.
 
 This repository is a hub of methods in the collection rooted at
 [lean4-netsci](https://github.com/formal-network-science/lean4-netsci). It holds the library
@@ -30,6 +30,7 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Reconstruction from data](#1-reconstruction-from-data) | 0 | 0 | 0 | 0 | 0 |
 | [2. Similarity of vertices and link prediction](#2-similarity-of-vertices-and-link-prediction) | 0 | 0 | 0 | 0 | 0 |
+| [3. Reconstruction from queries](#3-reconstruction-from-queries) | 0 | 0 | 0 | 0 | 0 |
 | **All** | **0** | **0** | **0** | **0** | **0** |
 
 <!-- END catalog:summary -->
@@ -48,6 +49,9 @@ network is in
 
 
 ### 2. Similarity of vertices and link prediction
+
+
+### 3. Reconstruction from queries
 
 <!-- END catalog:papers -->
 
