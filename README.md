@@ -28,10 +28,10 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Reconstruction from data](#1-reconstruction-from-data) | 25 | 0 | 0 | 0 | 25 |
-| [2. Similarity of vertices and link prediction](#2-similarity-of-vertices-and-link-prediction) | 11 | 0 | 0 | 0 | 11 |
-| [3. Reconstruction from queries](#3-reconstruction-from-queries) | 1 | 0 | 0 | 0 | 1 |
-| **All** | **37** | **0** | **0** | **0** | **37** |
+| [1. Reconstruction from data](#1-reconstruction-from-data) | 28 | 0 | 0 | 0 | 28 |
+| [2. Similarity of vertices and link prediction](#2-similarity-of-vertices-and-link-prediction) | 13 | 0 | 0 | 0 | 13 |
+| [3. Reconstruction from queries](#3-reconstruction-from-queries) | 6 | 0 | 0 | 0 | 6 |
+| **All** | **47** | **0** | **0** | **0** | **47** |
 
 <!-- END catalog:summary -->
 
@@ -49,9 +49,12 @@ The starred papers (★) are a shorter route through the field.
 
 ### 1. Reconstruction from data
 
+- [ ] ★ Chow, Liu (1968), [Approximating discrete probability distributions with dependence trees](https://doi.org/10.1109/tit.1968.1054142)
+- [ ] Butts (2003), [Network inference, error, and informant (in)accuracy: a Bayesian approach](https://doi.org/10.1016/s0378-8733(02)00038-2)
 - [ ] ★ Meinshausen, Bühlmann (2006), [High-dimensional graphs and variable selection with the Lasso](https://doi.org/10.1214/009053606000000281)
 - [ ] Yuan, Lin (2007), [Model selection and estimation in the Gaussian graphical model](https://doi.org/10.1093/biomet/asm018)
 - [ ] Friedman, Hastie, Tibshirani (2008), [Sparse inverse covariance estimation with the graphical lasso](https://doi.org/10.1093/biostatistics/kxm045)
+- [ ] Gonçalves, Warnick (2008), [Necessary and Sufficient Conditions for Dynamical Structure Reconstruction of LTI Networks](https://doi.org/10.1109/tac.2008.928114)
 - [ ] ★ Guimerà, Sales-Pardo (2009), [Missing and spurious interactions and the reconstruction of complex networks](https://doi.org/10.1073/pnas.0908366106)
 - [ ] Montanari, Bento (2009), [Which graphical models are difficult to learn?](https://papers.nips.cc/paper_files/paper/2009/hash/22fb0cee7e1f3bde58293de743871417-Abstract.html)
 - [ ] Ravikumar, Wainwright, Lafferty (2010), [High-dimensional Ising model selection using ℓ1-regularized logistic regression](https://doi.org/10.1214/09-aos691)
@@ -77,12 +80,14 @@ The starred papers (★) are a shorter route through the field.
 
 ### 2. Similarity of vertices and link prediction
 
+- [ ] Jeh, Widom (2002), [SimRank: a measure of structural-context similarity](https://doi.org/10.1145/775047.775126)
 - [ ] Adamic, Adar (2003), [Friends and neighbors on the Web](https://doi.org/10.1016/s0378-8733(03)00009-1)
 - [ ] Leicht, Holme, Newman (2006), [Vertex similarity in networks](https://doi.org/10.1103/PhysRevE.73.026120)
 - [ ] ★ Liben-Nowell, Kleinberg (2007), [The link-prediction problem for social networks](https://doi.org/10.1002/asi.20591)
 - [ ] Zhou, Lü, Zhang (2009), [Predicting missing links via local information](https://doi.org/10.1140/epjb/e2009-00335-8)
 - [ ] Backstrom, Leskovec (2011), [Supervised random walks: predicting and recommending links in social networks](https://doi.org/10.1145/1935826.1935914)
 - [ ] Sarkar, Chakrabarti, Moore (2011), [Theoretical Justification of Popular Link Prediction Heuristics](https://www.ijcai.org/proceedings/2011/0453.pdf)
+- [ ] Sarkar, Chakrabarti, Jordan (2014), [Nonparametric link prediction in large scale dynamic networks](https://doi.org/10.1214/14-ejs943)
 - [ ] Cohen, Zohar (2015), [An Axiomatic Approach to Link Prediction](https://doi.org/10.1609/aaai.v29i1.9189)
 - [ ] Lü, Pan, Zhou, Zhang, Stanley (2015), [Toward link predictability of complex networks](https://doi.org/10.1073/pnas.1424644112)
 - [ ] Zhao, Wu, Levina, Zhu (2017), [Link Prediction for Partially Observed Networks](https://doi.org/10.1080/10618600.2017.1286243)
@@ -92,6 +97,11 @@ The starred papers (★) are a shorter route through the field.
 ### 3. Reconstruction from queries
 
 - [ ] Alon, Asodi (2005), [Learning a Hidden Subgraph](https://doi.org/10.1137/s0895480103431071)
+- [ ] Beerliova, Eberhard, Erlebach, Hall, Hoffmann, Mihaľák, Ram (2006), [Network Discovery and Verification](https://doi.org/10.1109/jsac.2006.884015)
+- [ ] Reyzin, Srivastava (2007), [Learning and Verifying Graphs Using Queries with a Focus on Edge Counting](https://doi.org/10.1007/978-3-540-75225-7_24)
+- [ ] Angluin, Chen (2008), [Learning a hidden graph using O(log n) queries per edge](https://doi.org/10.1016/j.jcss.2007.06.006)
+- [ ] Choi, Kim (2008), [Optimal query complexity bounds for finding graphs](https://doi.org/10.1145/1374376.1374484)
+- [ ] Kannan, Mathieu, Zhou (2018), [Graph Reconstruction and Verification](https://doi.org/10.1145/3199606)
 
 <!-- END catalog:papers -->
 
